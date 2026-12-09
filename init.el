@@ -779,10 +779,12 @@ The ORDER can be used to deduce the feature context."
 ;; typescript-language-server
 ;; tsserver
 
+;; https://zenn.dev/tetradice/articles/e963950998f2db
 ;; mise use -g node@24
 ;; mise use -g vscode-langservers-extracted@latest
 ;;
-;; https://github.com/golang/tools/gopls
+;; https://github.com/golang/tools/tree/master/gopls
+;; go install golang.org/x/tools/gopls@latest
 ;;
 ;; Svelte
 ;; https://qiita.com/akirak/items/11dafdf89e32d34f3fc9
@@ -861,7 +863,7 @@ The ORDER can be used to deduce the feature context."
 ;; 
 (setup treesit
   (:option treesit-font-lock-level 4
-           treesit-extra-load-path '("c:/msys64/home/00213717/emacs-tree-sitter-module-dll/dist"))
+           treesit-extra-load-path '("c:/msys64/home/foobar/emacs-tree-sitter-module-dll/dist")) ;; edit HERE
   )
 ;;          treesit-language-source-alist
 ;;          '((bash "https://github.com/tree-sitter/tree-sitter-bash")
